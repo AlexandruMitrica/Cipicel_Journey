@@ -1,1 +1,1 @@
-This is a link for a gameplay trailer: https://youtu.be/sWKvdlhOpz8
+This is a project made in Java named "Cipicel's Journey" with simple physics and with assets copyright free. Is a small project but build with passion. Here is a link for a gameplay trailer: https://youtu.be/sWKvdlhOpz8
